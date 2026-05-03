@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSearch | Discover Movies</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">Cine<span>Search</span></div>
+            <form id="search-form">
+                <input type="text" id="search-input" placeholder="Search for movies or series..." required>
+                <button type="submit">Search</button>
+            </form>
+        </header>
+
+        <main>
+            <h2 id="results-title" class="section-title">Search Results</h2>
+            
+            <div id="movie-grid" class="movie-grid">
+                
+            </div>
+
+            <div id="loader" class="loader hidden"></div>
+        </main>
+
+        <div id="movie-modal" class="modal hidden">
+            <div class="modal-content">
+                <button id="close-modal" class="close-btn">&times;</button>
+                
+                <div id="modal-body" class="modal-body">
+                    <!-- <div class="modal-flex">
+                        <div class="modal-left">
+                            <img src="" alt="" id="modal-poster">
+                        </div>
+                        <div class="modal-right">
+                            <h2 id="modal-title">Movie Title</h2>
+                            <p id="modal-plot">Loading plot details...</p>
+                            <div class="modal-meta">
+                                <p><strong>Director:</strong> <span id="modal-director">N/A</span></p>
+                                <p><strong>Actors:</strong> <span id="modal-actors">N/A</span></p>
+                                <p><strong>IMDb Rating:</strong> <span id="modal-rating">N/A</span></p>
+                            </div>
+                        </div>
+                    </div> -->
+                </div>
+
+            </div>
+        </div>
+        </div>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
